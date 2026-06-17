@@ -1,0 +1,259 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ===== BACKGROUND ===== */
+
+.bg-tech {
+  background-image: url("../images/background/tech-bg.jpg");
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+
+.bg-overlay {
+  background: linear-gradient(
+    to bottom,
+    rgba(0,0,0,0.25),
+    rgba(0,0,0,0.45),
+    rgba(0,0,0,0.75)
+  );
+}
+
+/* ===== HERO ===== */
+
+.hero-banner {
+  background-image: url("../images/banner/tech-hero.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 360px;
+  border-radius: 1.5rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    to right,
+    rgba(0,0,0,0.6),
+    rgba(0,0,0,0.25)
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+
+  background: rgba(255,255,255,0.08);
+  backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255,255,255,0.18);
+  border-radius: 1rem;
+
+  padding: 2rem;
+  max-width: 460px;
+}
+
+/* ===== SEARCH ===== */
+
+.search-box {
+  @apply bg-white rounded-xl flex overflow-hidden shadow;
+}
+
+.search-input {
+  @apply flex-1 px-4 py-3 text-gray-800 outline-none;
+}
+
+.search-btn {
+  @apply bg-blue-600 hover:bg-blue-700 px-6 text-white font-medium;
+}
+
+/* ===== LOGIN MODAL ===== */
+
+.login-modal {
+  position: fixed;
+  inset: 0;
+  display: none;
+
+  align-items: center;
+  justify-content: center;
+
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(6px);
+
+  z-index: 50;
+}
+
+.login-modal.active {
+  display: flex;
+}
+
+/* ===== LOGIN BOX ===== */
+
+.login-box {
+
+  width: 420px;
+
+  background: white;
+
+  border-radius: 1rem;
+
+  padding: 2.5rem;
+
+  box-shadow:
+  0 20px 60px rgba(0,0,0,0.25);
+}
+
+/* ===== INPUT ===== */
+
+.login-input {
+
+  width: 100%;
+
+  padding: 0.8rem 1rem;
+
+  border-radius: 0.75rem;
+
+  border: 1px solid #d1d5db;
+
+  background: #f9fafb;
+
+  transition: all 0.2s;
+}
+
+.login-input:focus {
+
+  background: white;
+
+  border-color: #2563eb;
+
+  box-shadow: 0 0 0 3px rgba(59,130,246,0.2);
+
+  outline: none;
+}
+
+/* ===== BUTTON ===== */
+
+.login-btn {
+
+  width: 100%;
+
+  padding: 0.9rem;
+
+  border-radius: 0.75rem;
+
+  font-weight: 600;
+
+  color: white;
+
+  background: linear-gradient(
+  to right,
+  #2563eb,
+  #4f46e5
+  );
+}
+
+.login-btn:hover {
+
+  opacity: 0.9;
+}
+
+/* ===== ICONS ===== */
+
+.device-icon {
+
+  height: 56px;
+
+  margin: auto;
+
+  margin-bottom: 8px;
+}
+
+/* ===== FOOTER ===== */
+
+.site-footer {
+
+  text-align: center;
+
+  color: #9ca3af;
+
+  font-size: 14px;
+
+  margin-top: 80px;
+
+  padding-bottom: 20px;
+}
+
+/* ===== RESPONSIVE ===== */
+
+@media(max-width:768px){
+
+.hero-banner{
+
+min-height:300px;
+
+}
+
+.hero-content{
+
+padding:1.5rem;
+
+}
+
+}
+
+/* ===== LOGIN CONTAINER 2 CỘT ===== */
+
+.login-container{
+  width: 900px;
+  max-width: 95%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.5);
+}
+
+/* LEFT SIDE */
+
+.login-left{
+  background-image:url("../images/banner/tech-hero.jpg");
+  background-size:cover;
+  background-position:center;
+  position:relative;
+  min-height:420px;
+}
+
+.login-left::before{
+  content:"";
+  position:absolute;
+  inset:0;
+  background:linear-gradient(
+  to bottom right,
+  rgba(30,64,175,0.9),
+  rgba(37,99,235,0.7)
+  );
+}
+
+.login-left-content{
+  position:relative;
+  z-index:2;
+  padding:40px;
+  color:white;
+}
+
+/* RIGHT SIDE */
+
+.login-right{
+  background:white;
+  padding:40px;
+  display:flex;
+  align-items:center;
+}
+
+.login-form-box{
+  width:100%;
+}
